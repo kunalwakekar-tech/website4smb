@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Heritage Exit | Private Succession Advisory</title>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #f9f7f2;
+            --forest: #1b3022;
+            --gold: #9d8447;
+            --text: #2c2c2c;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Crimson Pro', serif; background-color: var(--cream); color: var(--text); line-height: 1.8; }
+        h1, h2, h3 { font-weight: 700; color: var(--forest); }
+        p { font-size: 1.2rem; }
+
+        /* Navigation */
+        nav { padding: 30px 5%; display: flex; justify-content: space-between; align-items: center; background: transparent; }
+        .logo { font-family: 'Montserrat', sans-serif; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--forest); font-size: 0.9rem; }
+        .nav-link { color: var(--gold); text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.8rem; border-bottom: 1px solid var(--gold); }
+
+        /* Hero Section */
+        .hero { padding: 100px 5% 60px; text-align: center; max-width: 1000px; margin: 0 auto; }
+        .hero span { font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 4px; font-size: 0.8rem; color: var(--gold); display: block; margin-bottom: 20px; }
+        .hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 30px; }
+        .hero i { font-weight: 400; }
+
+        /* Image/Quote Section */
+        .featured-quote { background: var(--forest); color: var(--cream); padding: 80px 10%; margin: 60px 0; position: relative; }
+        .featured-quote h2 { color: var(--cream); font-size: 2.2rem; font-style: italic; font-weight: 400; max-width: 800px; }
+        .featured-quote::after { content: "“"; position: absolute; top: 20px; left: 5%; font-size: 8rem; color: var(--gold); opacity: 0.3; }
+
+        /* Long Form Body */
+        .content-block { padding: 60px 10%; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+        .content-block h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        
+        /* Service Tiles */
+        .tile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2px; background: #e0ddd5; border: 1px solid #e0ddd5; margin: 80px 0; }
+        .tile { background: var(--cream); padding: 60px 40px; }
+        .tile h3 { font-family: 'Montserrat', sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 20px; }
+        .tile p { font-size: 1.1rem; }
+
+        /* The Form */
+        .inquiry-wrap { background: #fff; padding: 100px 5%; border-top: 1px solid #e0ddd5; }
+        .form-container { max-width: 700px; margin: 0 auto; text-align: center; }
+        .form-container h2 { font-size: 3rem; margin-bottom: 40px; }
+        
+        .styled-form { text-align: left; margin-top: 50px; }
+        .field-row { margin-bottom: 35px; border-bottom: 1px solid #d1ced1; }
+        label { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 10px; color: var(--gold); }
+        input, select, textarea { width: 100%; padding: 15px 0; border: none; background: transparent; font-family: 'Crimson Pro', serif; font-size: 1.4rem; color: var(--forest); outline: none; }
+        
+        .submit-btn { background: var(--forest); color: var(--cream); padding: 25px 60px; border: none; font-family: 'Montserrat', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 3px; font-size: 0.9rem; cursor: pointer; margin-top: 40px; transition: 0.4s; width: 100%; }
+        .submit-btn:hover { background: var(--gold); }
+
+        footer { padding: 80px 5%; background: var(--forest); color: #8e9a91; text-align: center; }
+        .legal { max-width: 800px; margin: 40px auto 0; font-size: 0.8rem; line-height: 1.6; opacity: 0.6; }
+
+        @media (max-width: 850px) {
+            .content-block { grid-template-columns: 1fr; gap: 40px; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Heritage Succession Partners</div>
+        <a href="#inquiry" class="nav-link">Private Inquiry</a>
+    </nav>
+
+    <header class="hero">
+        <span>A Life's Work. Well Handled.</span>
+        <h1>You spent thirty years <i>building</i>.<br>Spend the next thirty <i>living</i>.</h1>
+        <p>The exit of a business owner is more than a transaction—it is a transition of identity. We provide the discreet, high-level advisory necessary to protect your legacy and secure your future.</p>
+    </header>
+
+    <div class="featured-quote">
+        <h2>"The most successful exit isn't just about the highest number; it's about walking away with your head high and your legacy intact."</h2>
+    </div>
+
+    <section class="content-block">
+        <div>
+            <h2>Protecting the Legacy.</h2>
+            <p>For decades, your business has been the heartbeat of your family and your community. When it comes time to step away, you shouldn't have to choose between a fair price and the preservation of what you've built.</p>
+            <p style="margin-top:20px;">We specialize in finding the "right" successor—buyers who aren't just looking at spreadsheets, but who value the culture, the employees, and the reputation you have spent a lifetime cultivating.</p>
+        </div>
+        <div>
+            <h2 style="font-style: italic; font-weight: 400;">The Silent Sale.</h2>
+            <p>A public listing is the enemy of a successful exit. It creates uncertainty among your staff and opportunity for your competitors.</p>
+            <p style="margin-top:20px;">Our process is entirely "off-market." We leverage a private, global network of high-net-worth individuals and family offices to find your buyer without ever making a public announcement.</p>
+        </div>
+    </section>
+
+    <div class="tile-grid">
+        <div class="tile">
+            <h3>Discretion</h3>
+            <p>100% confidential. Your employees, customers, and competitors remain unaware of the process until the ink is dry.</p>
+        </div>
+        <div class="tile">
+            <h3>Precision</h3>
+            <p>We recast your financials to highlight the true enterprise value, ensuring your retirement is fully funded by your success.</p>
+        </div>
+        <div class="tile">
+            <h3>Succession</h3>
+            <p>We vet for character as much as capital. We find the person who is ready to carry your torch into the next generation.</p>
+        </div>
+    </div>
+
+    <section class="inquiry-wrap" id="inquiry">
+        <div class="form-container">
+            <span>The Journey Begins Here</span>
+            <h2>An Initial Conversation</h2>
+            <p>Tell us a little about what you've built. All communications are directed to our founding partners and held in the strictest of confidence.</p>
+            
+            <form name="heritage-exit" method="POST" data-netlify="true" class="styled-form">
+                <div class="field-row">
+                    <label>Your Full Name</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="field-row">
+                    <label>Nature of Your Business</label>
+                    <input type="text" name="business-type" placeholder="e.g. Precision Manufacturing, Regional Logistics" required>
+                </div>
+                <div class="field-row">
+                    <label>Estimated Annual Net Profit</label>
+                    <select name="profit">
+                        <option>$500k - $1M</option>
+                        <option>$1M - $5M</option>
+                        <option>$5M - $20M</option>
+                        <option>$20M+</option>
+                    </select>
+                </div>
+                <div class="field-row">
+                    <label>Your Ideal Timeline for Exit</label>
+                    <select name="timeline">
+                        <option>Immediate (Under 6 months)</option>
+                        <option>Strategic (1-2 years)</option>
+                        <option>Planning (3+ years)</option>
+                    </select>
+                </div>
+                <div class="field-row">
+                    <label>Phone Number for Discreet Contact</label>
+                    <input type="tel" name="phone" required>
+                </div>
+                <button type="submit" class="submit-btn">Begin My Private Valuation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo" style="color: var(--gold); margin-bottom: 20px;">Heritage Succession Partners</div>
+        <p>&copy; 2026 Heritage Advisory Group. All rights reserved.</p>
+        <div class="legal">
+            <strong>Confidentiality Disclosure:</strong> Heritage Succession Partners is a private advisory firm. We are not a licensed securities broker, dealer, or financial advisor. All services provided are strictly for business succession planning and asset sale preparation. Past results are not indicative of future success, and all potential transactions require the oversight of independent legal and tax professionals.
+        </div>
+    </footer>
+
+</body>
+</html>
